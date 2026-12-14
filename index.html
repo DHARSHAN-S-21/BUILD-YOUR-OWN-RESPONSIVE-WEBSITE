@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dharshan | my little corner of the web</title>
+<meta name="claude:search" content="Personal homepage of Dharshan Dharmadurai S, a student learning web development in Coimbatore. Simple one-page site with an intro, what he knows (HTML, CSS, Bootstrap), things he has built and how to reach him. Plain, friendly look.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fbf8f1;--ink:#222;--soft:#666;--line:#ddd5c4;--link:#c2410c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17181a;--ink:#ececec;--soft:#a0a0a0;--line:#34363a;--link:#ff9a62}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Georgia,"Times New Roman",serif}
+main{max-width:640px;margin:0 auto;padding:40px 22px 60px}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:56px;font-family:system-ui,sans-serif;font-size:.95rem}
+header a{margin-left:16px;color:var(--soft)}
+header b{font-weight:600}
+h1{font-size:2.6rem;line-height:1.15;margin:0 0 18px}
+h2{font-size:1.4rem;margin:56px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+p{margin:0 0 14px}
+.soft{color:var(--soft)}
+ul{padding-left:20px;margin:0}
+li{margin-bottom:10px}
+.proj{margin-bottom:22px}
+.proj b{display:block}
+.tag{font:.8rem system-ui,sans-serif;color:var(--soft)}
+form{margin-top:14px;font-family:system-ui,sans-serif}
+label{display:block;font-size:.9rem;margin:12px 0 4px}
+input,textarea{width:100%;padding:10px;font:inherit;font-size:1rem;background:transparent;color:var(--ink);border:1px solid var(--soft);border-radius:3px}
+button{margin-top:14px;padding:10px 20px;font:inherit;font-size:1rem;background:var(--ink);color:var(--bg);border:0;border-radius:3px;cursor:pointer}
+#ok{margin-top:10px;font-size:.95rem}
+footer{margin-top:60px;font:.85rem system-ui,sans-serif;color:var(--soft)}
+@media(max-width:520px){h1{font-size:2.1rem}}
+</style>
+</head>
+<body>
+<main>
+<header><b>Dharshan</b><nav><a href="#about">about</a><a href="#know">what I know</a><a href="#made">things I made</a><a href="#contact">say hi</a></nav></header>
+
+<h1>Hey, I'm Dharshan.</h1>
+<p>I'm Dharshan Dharmadurai S, a student from Coimbatore. I'm learning to build websites and this page is one of them.</p>
+<p class="soft">I made it myself with plain HTML and CSS, so it's simple on purpose.</p>
+
+<h2 id="about">A bit about me</h2>
+<p>I got into web development because I wanted to see my own ideas show up in a browser. The first time a page I wrote actually loaded, I was hooked.</p>
+<p>Right now I'm practising every day, breaking things and fixing them. JavaScript is next on my list.</p>
+
+<h2 id="know">What I know so far</h2>
+<ul>
+<li><b>HTML</b>: headings, links, images, lists, tables and forms.</li>
+<li><b>CSS</b>: colors, fonts, flexbox, and making pages look okay on a phone.</li>
+<li><b>Bootstrap</b>: the grid, buttons, navbar and cards. Still learning the tricky parts.</li>
+</ul>
+<p class="soft" style="margin-top:14px">I finished a static website course in April 2026 and have been building on it since.</p>
+
+<h2 id="made">Things I made</h2>
+<div class="proj"><b>This website</b><span class="tag">HTML, CSS</span><p>My first proper personal page.</p></div>
+<div class="proj"><b>Landing page practice</b><span class="tag">HTML, CSS, Bootstrap</span><p>A one-page site with a top banner, features and a sign-up section.</p></div>
+<div class="proj"><b>Blog layout</b><span class="tag">HTML, CSS</span><p>Practising columns that shrink to one on mobile. Still working on it.</p></div>
+
+<h2 id="contact">Say hi</h2>
+<p>Want to talk about a project, or just share a tip? Drop me a message.</p>
+<form id="f">
+<label for="n">Your name</label><input id="n" required>
+<label for="e">Your email</label><input id="e" type="email" required>
+<label for="m">Message</label><textarea id="m" rows="4" required></textarea>
+<button type="submit">Send</button>
+<div id="ok" role="status"></div>
+</form>
+
+<footer>Dharshan Dharmadurai S, Coimbatore, 2026</footer>
+</main>
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+ev.preventDefault();
+document.getElementById('ok').textContent='Thanks '+document.getElementById('n').value+', got it!';
+this.reset();
+});
+</script>
+</body>
+</html>
